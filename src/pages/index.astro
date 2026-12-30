@@ -1,12 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import Bones from '../components/Bones.astro';
+import { ICON } from '../scripts/store.js';
 import '../styles/slider.css';
 ---
 <Base title="Try the Look" home>
   <div class="shop" id="looks">
     <section class="stage" id="stage" aria-label="Looks">
-      <a class="tab" href="/shop/">Shop the collection</a>
+      <a class="tab" href="/shop/" aria-label="Shop the collection"><b>Shop<span> the collection</span></b><Fragment set:html={ICON.arrow} /></a>
       <div class="heading">
         <div class="intro">
           <h1>Try the Look.</h1>
