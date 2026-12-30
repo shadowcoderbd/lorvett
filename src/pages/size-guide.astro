@@ -1,0 +1,19 @@
+---
+import Info from '../layouts/Info.astro';
+import { PRODUCTS, fullName } from '../scripts/store.js';
+import { CATEGORIES } from '../data/copy.js';
+const cats = Object.entries(CATEGORIES).map(([k, v]) => [v, PRODUCTS.filter(p => p.cat === k && p.chart)]).filter(c => c[1].length);
+---
+<Info title="Size guide" intro="Every piece is measured by hand, laid flat, in inches. Compare with something you already own and like.">
+  <dl>
+    <dt>Length</dt><dd>From where the collar meets the shoulder, straight down to the hem.</dd>
+    <dt>Chest</dt><dd>Straight across, from one armpit seam to the other.</dd>
+    <dt>Sleeve</dt><dd>From the shoulder seam to the edge of the cuff.</dd>
+    <dt>Shoulder</dt><dd>Across the front, from one sleeve seam to the other.</dd>
+  </dl>
+  <p>Measurements can vary by half an inch. Drop shoulder pieces are cut loose: take your usual size for that fit, or one down for a closer one.</p>
+  {cats.map(([name, list]) => <section><h2>{name}</h2><div class="scroll"><table>
+    <thead><tr><th>Piece</th><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve</th><th>Shoulder</th></tr></thead>
+    <tbody>{list.map(p => p.chart.map((r, i) => <tr class:list={{ first: i === 0 }}><th>{i === 0 && <a href={`/product/${p.slug}/`}>{fullName(p)}</a>}</th>{r.map(c => <td>{c}</td>)}</tr>))}</tbody>
+  </table></div></section>)}
+</Info>

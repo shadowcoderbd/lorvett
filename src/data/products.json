@@ -1,0 +1,1276 @@
+[
+  {
+    "id": 5985,
+    "slug": "regular-fit-t-shirt-raven-black",
+    "name": "Regular Fit T‑shirt",
+    "color": "Raven Black",
+    "cat": "tshirts",
+    "price": 640,
+    "sizes": [
+      [
+        "M",
+        5986,
+        1
+      ],
+      [
+        "L",
+        5987,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton single jersey",
+      "220 GSM",
+      "1×1 ribbed crew collar",
+      "Silicon and enzyme wash",
+      "Pre-shrunk"
+    ],
+    "chart": null,
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-RT-RVBLK",
+    "tone": "#29292e"
+  },
+  {
+    "id": 5974,
+    "slug": "wide-wide-leg-sweatpants-raven-black",
+    "name": "Extra Wide Leg Sweatpants",
+    "color": "Raven Black",
+    "cat": "pants",
+    "price": 990,
+    "sizes": [
+      [
+        "M",
+        5975,
+        0
+      ],
+      [
+        "L",
+        5976,
+        0
+      ]
+    ],
+    "photos": 1,
+    "details": [
+      "350 GSM"
+    ],
+    "chart": null,
+    "rating": 0.0,
+    "reviews": 0,
+    "mockup": 1,
+    "sku": "",
+    "tone": "#181818"
+  },
+  {
+    "id": 5964,
+    "slug": "wide-leg-sweatpants-raven-black",
+    "name": "Wide Leg Sweatpants",
+    "color": "Raven Black",
+    "cat": "pants",
+    "price": 790,
+    "sizes": [
+      [
+        "M",
+        5967,
+        0
+      ],
+      [
+        "L",
+        5968,
+        1
+      ],
+      [
+        "XL",
+        5969,
+        1
+      ]
+    ],
+    "photos": 1,
+    "details": [
+      "300 GSM"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 1,
+    "mockup": 1,
+    "sku": "",
+    "tone": "#181818"
+  },
+  {
+    "id": 5956,
+    "slug": "drop-shoulder-hoodie-beige",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Beige",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "L",
+        5958,
+        1
+      ],
+      [
+        "XL",
+        5959,
+        0
+      ],
+      [
+        "XXL",
+        5961,
+        1
+      ]
+    ],
+    "photos": 1,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 0.0,
+    "reviews": 0,
+    "mockup": 1,
+    "sku": "LRVT-DHD-BEIGE",
+    "tone": "#9f8d7c"
+  },
+  {
+    "id": 5950,
+    "slug": "regular-fit-t-shirt-pure-white",
+    "name": "Regular Fit T‑shirt",
+    "color": "Pure White",
+    "cat": "tshirts",
+    "price": 640,
+    "sizes": [
+      [
+        "M",
+        5951,
+        1
+      ],
+      [
+        "L",
+        5952,
+        1
+      ],
+      [
+        "XL",
+        5953,
+        1
+      ],
+      [
+        "XXL",
+        5955,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton single jersey",
+      "220 GSM",
+      "1×1 ribbed crew collar",
+      "Silicon and enzyme wash",
+      "Pre-shrunk"
+    ],
+    "chart": null,
+    "rating": 0.0,
+    "reviews": 0,
+    "mockup": 1,
+    "sku": "LRVT-RT-PRWHT",
+    "tone": "#f3f3f5"
+  },
+  {
+    "id": 5905,
+    "slug": "drop-shoulder-hoodie-fern-green",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Fern Green",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "M",
+        5906,
+        1
+      ],
+      [
+        "L",
+        5907,
+        1
+      ],
+      [
+        "XL",
+        5908,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "M",
+        "27.75",
+        "21.5",
+        "22.25",
+        "23.25"
+      ],
+      [
+        "L",
+        "28",
+        "21.25",
+        "22.5",
+        "24"
+      ],
+      [
+        "XL",
+        "29",
+        "22.5",
+        "23.5",
+        "25"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-DHD-FNGRN",
+    "tone": "#547147"
+  },
+  {
+    "id": 5900,
+    "slug": "drop-shoulder-hoodie-raven-black-special-edition",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Raven Black",
+    "cat": "hoodies",
+    "price": 1890,
+    "sizes": [
+      [
+        "L",
+        5901,
+        0
+      ],
+      [
+        "XL",
+        5902,
+        0
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Heavyweight",
+      "80/20 Cotton-Polyester fleece",
+      "400 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "L",
+        "28",
+        "21.5",
+        "20.75",
+        "23.75"
+      ],
+      [
+        "XL",
+        "29",
+        "23",
+        "21.5",
+        "24.5"
+      ]
+    ],
+    "rating": 5.0,
+    "reviews": 2,
+    "special": 1,
+    "sku": "LRVT-DHD-RVBLK",
+    "tone": "#202126"
+  },
+  {
+    "id": 5894,
+    "slug": "drop-shoulder-sweatshirt-burgundy-special-edition",
+    "name": "Drop Shoulder Sweatshirt",
+    "color": "Burgundy",
+    "cat": "sweatshirts",
+    "price": 1590,
+    "sizes": [
+      [
+        "M",
+        5895,
+        1
+      ],
+      [
+        "L",
+        5899,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "325+ GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash",
+      "Blouson Sleeve"
+    ],
+    "chart": [
+      [
+        "M",
+        "27",
+        "22.25",
+        "24.25",
+        "23"
+      ],
+      [
+        "L",
+        "28",
+        "23",
+        "24.5",
+        "24.25"
+      ]
+    ],
+    "rating": 5.0,
+    "reviews": 1,
+    "special": 1,
+    "sku": "LRVT-DST-BRGN",
+    "tone": "#6b173c"
+  },
+  {
+    "id": 5888,
+    "slug": "drop-shoulder-hoodie-slate-blue-special-edition",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Slate Blue",
+    "cat": "hoodies",
+    "price": 1890,
+    "sizes": [
+      [
+        "L",
+        5890,
+        1
+      ],
+      [
+        "XL",
+        5891,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Heavyweight",
+      "80/20 Cotton-Polyester fleece",
+      "400 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "L",
+        "27.75",
+        "22",
+        "23",
+        "24"
+      ],
+      [
+        "XL",
+        "29",
+        "23",
+        "23.5",
+        "25"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "special": 1,
+    "sku": "LRVT-DHD-SLTBL",
+    "tone": "#757a8c"
+  },
+  {
+    "id": 5869,
+    "slug": "drop-shoulder-sweatshirt-carmine-special-edition",
+    "name": "Drop Shoulder Sweatshirt",
+    "color": "Carmine",
+    "cat": "sweatshirts",
+    "price": 1590,
+    "sizes": [
+      [
+        "M",
+        5870,
+        0
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "M",
+        "27.25",
+        "22.5",
+        "22",
+        "22.75"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "special": 1,
+    "sku": "LRVT-DST-CRMN",
+    "tone": "#721333"
+  },
+  {
+    "id": 5861,
+    "slug": "drop-shoulder-hoodie-espresso",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Espresso",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "M",
+        5862,
+        1
+      ],
+      [
+        "L",
+        5863,
+        1
+      ],
+      [
+        "XL",
+        5864,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "M",
+        "27",
+        "22",
+        "21",
+        "23.5"
+      ],
+      [
+        "L",
+        "27.25",
+        "22.75",
+        "21",
+        "24"
+      ],
+      [
+        "XL",
+        "28.25",
+        "23.25",
+        "21.25",
+        "24.5"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-DHD-ESPRS",
+    "tone": "#44323e"
+  },
+  {
+    "id": 5819,
+    "slug": "regular-fit-hoodie-lavender",
+    "name": "Regular Fit Hoodie",
+    "color": "Lavender",
+    "cat": "hoodies",
+    "price": 1490,
+    "sizes": [
+      [
+        "M",
+        5820,
+        1
+      ],
+      [
+        "L",
+        5821,
+        1
+      ],
+      [
+        "XL",
+        5822,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "M",
+        "27",
+        "20.25",
+        "22.5",
+        "18.5"
+      ],
+      [
+        "L",
+        "27.25",
+        "22",
+        "22.5",
+        "20.5"
+      ],
+      [
+        "XL",
+        "29.5",
+        "21.75",
+        "24.25",
+        "19.75"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-RHD-LVNDR",
+    "tone": "#aa9ecf"
+  },
+  {
+    "id": 5814,
+    "slug": "drop-shoulder-hoodie-jungle-green",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Jungle Green",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "M",
+        5817,
+        1
+      ],
+      [
+        "L",
+        5815,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "M",
+        "27",
+        "21",
+        "19.5",
+        "22.5"
+      ],
+      [
+        "L",
+        "28",
+        "21.25",
+        "20.75",
+        "23.5"
+      ]
+    ],
+    "rating": 5.0,
+    "reviews": 1,
+    "sku": "LRVT-DHD-JNGRN",
+    "tone": "#2e5657"
+  },
+  {
+    "id": 5783,
+    "slug": "drop-shoulder-hoodie-pure-white",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Pure White",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "L",
+        5785,
+        1
+      ],
+      [
+        "XL",
+        5786,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "L",
+        "27.25",
+        "22",
+        "20.5",
+        "24"
+      ],
+      [
+        "XL",
+        "29.5",
+        "23.25",
+        "21.5",
+        "24"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-DHD-PRWHT",
+    "tone": "#f3f3f5"
+  },
+  {
+    "id": 5770,
+    "slug": "drop-shoulder-t-shirt-ford-blue",
+    "name": "Drop Shoulder T‑shirt",
+    "color": "Ford Blue",
+    "cat": "tshirts",
+    "price": 740,
+    "sizes": [
+      [
+        "L",
+        5772,
+        1
+      ],
+      [
+        "XL",
+        5773,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton single jersey",
+      "220 GSM",
+      "1×1 ribbed crew collar",
+      "Silicon and enzyme wash",
+      "Pre-shrunk"
+    ],
+    "chart": [
+      [
+        "L",
+        "28",
+        "21.5",
+        "9.5",
+        "22"
+      ],
+      [
+        "XL",
+        "29",
+        "22.25",
+        "10",
+        "23.25"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-DT-FRBLU",
+    "tone": "#21293c"
+  },
+  {
+    "id": 5697,
+    "slug": "regular-fit-hoodie-dark-navy",
+    "name": "Regular Fit Hoodie",
+    "color": "Dark Navy",
+    "cat": "hoodies",
+    "price": 1490,
+    "sizes": [
+      [
+        "M",
+        5698,
+        1
+      ],
+      [
+        "L",
+        5699,
+        1
+      ],
+      [
+        "XL",
+        5700,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": [
+      [
+        "M",
+        "27",
+        "20",
+        "21.75",
+        "19"
+      ],
+      [
+        "L",
+        "28",
+        "20.75",
+        "22.25",
+        "20.25"
+      ],
+      [
+        "XL",
+        "29",
+        "22",
+        "23",
+        "20.75"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-RHD-DKNVY",
+    "tone": "#2f3556"
+  },
+  {
+    "id": 5629,
+    "slug": "drop-shoulder-t-shirt-forest-green",
+    "name": "Drop Shoulder T‑shirt",
+    "color": "Forest Green",
+    "cat": "tshirts",
+    "price": 740,
+    "sizes": [
+      [
+        "M",
+        5630,
+        1
+      ],
+      [
+        "L",
+        5635,
+        1
+      ],
+      [
+        "XL",
+        5631,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton single jersey",
+      "210 GSM",
+      "1×1 ribbed crew collar",
+      "Silicon and enzyme wash",
+      "Pre-shrunk"
+    ],
+    "chart": [
+      [
+        "M",
+        "27.25",
+        "21",
+        "9",
+        "21.5"
+      ],
+      [
+        "L",
+        "28",
+        "21.5",
+        "9.5",
+        "21.75"
+      ],
+      [
+        "XL",
+        "29.25",
+        "22.5",
+        "10",
+        "23"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-DT-FRGRN",
+    "tone": "#2c3f3b"
+  },
+  {
+    "id": 5604,
+    "slug": "drop-shoulder-t-shirt-carmine",
+    "name": "Drop Shoulder T‑shirt",
+    "color": "Carmine",
+    "cat": "tshirts",
+    "price": 740,
+    "sizes": [
+      [
+        "M",
+        5605,
+        1
+      ],
+      [
+        "XL",
+        5607,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Heavyweight",
+      "100% Cotton single jersey",
+      "230 GSM",
+      "1×1 ribbed crew collar",
+      "Silicon and enzyme wash",
+      "Pre-shrunk"
+    ],
+    "chart": [
+      [
+        "M",
+        "26.5",
+        "21.5",
+        "9",
+        "22"
+      ],
+      [
+        "XL",
+        "28.25",
+        "23.25",
+        "9.5",
+        "24"
+      ]
+    ],
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-DT-CARMN",
+    "tone": "#85213f"
+  },
+  {
+    "id": 5491,
+    "slug": "drop-shoulder-sweatshirt-raven-black",
+    "name": "Drop Shoulder Sweatshirt",
+    "color": "Raven Black",
+    "cat": "sweatshirts",
+    "price": 1090,
+    "sizes": [
+      [
+        "M",
+        5492,
+        1
+      ],
+      [
+        "L",
+        5493,
+        1
+      ],
+      [
+        "XL",
+        5497,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton",
+      "300 GSM",
+      "Double-knit Interlock",
+      "1×1 Rib",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 2,
+    "sku": "LRVT-DST-RVBLK",
+    "tone": "#24252c"
+  },
+  {
+    "id": 5485,
+    "slug": "regular-fit-t-shirt-chestnut-brown",
+    "name": "Regular Fit T‑shirt",
+    "color": "Chestnut Brown",
+    "cat": "tshirts",
+    "price": 590,
+    "sizes": [
+      [
+        "M",
+        5570,
+        1
+      ],
+      [
+        "L",
+        5571,
+        1
+      ],
+      [
+        "XL",
+        5487,
+        1
+      ]
+    ],
+    "photos": 4,
+    "details": [
+      "Midweight",
+      "100% Cotton single jersey",
+      "180 GSM",
+      "1×1 ribbed crew collar",
+      "Silicon and enzyme wash",
+      "Pre-shrunk"
+    ],
+    "chart": [
+      [
+        "M",
+        "27.25",
+        "20.5",
+        "8.5",
+        "17.5"
+      ],
+      [
+        "L",
+        "28.25",
+        "21.5",
+        "8.5",
+        "18.5"
+      ],
+      [
+        "XL",
+        "30.25",
+        "22",
+        "9.25",
+        "19"
+      ]
+    ],
+    "rating": 5.0,
+    "reviews": 1,
+    "sku": "LRVT-RT-CTBRN",
+    "tone": "#623e37"
+  },
+  {
+    "id": 5478,
+    "slug": "zipper-drop-shoulder-hoodie-vintage-wine",
+    "name": "Zipper Drop Shoulder Hoodie",
+    "color": "Vintage Wine",
+    "cat": "hoodies",
+    "price": 1490,
+    "sizes": [
+      [
+        "L",
+        5479,
+        0
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Midweight",
+      "100% Cotton fleece",
+      "300 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash",
+      "Drop Shoulder Fit"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 3,
+    "sku": "LRVT-ZDHD-VNTGWN",
+    "tone": "#9a526f"
+  },
+  {
+    "id": 5470,
+    "slug": "zipper-boxy-fit-hoodie-raven-black",
+    "name": "Zipper Boxy Fit Hoodie",
+    "color": "Raven Black",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "L",
+        5472,
+        1
+      ],
+      [
+        "XL",
+        5473,
+        1
+      ]
+    ],
+    "photos": 3,
+    "details": [
+      "Heavyweight",
+      "100% Cotton fleece",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash",
+      "Boxy Fit"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 3,
+    "sku": "LRVT-ZBXHD-RVBLK",
+    "tone": "#363842"
+  },
+  {
+    "id": 5462,
+    "slug": "regular-fit-hoodie-raven-black",
+    "name": "Regular Fit Hoodie",
+    "color": "Raven Black",
+    "cat": "hoodies",
+    "price": 1490,
+    "sizes": [
+      [
+        "M",
+        5463,
+        1
+      ],
+      [
+        "L",
+        5464,
+        1
+      ],
+      [
+        "XL",
+        5465,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "97% Cotton, 3% Spandex",
+      "350 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-RHD-RVBLK",
+    "tone": "#363840"
+  },
+  {
+    "id": 5448,
+    "slug": "drop-shoulder-sweatshirt-lavender",
+    "name": "Drop Shoulder Sweatshirt",
+    "color": "Lavender",
+    "cat": "sweatshirts",
+    "price": 1290,
+    "sizes": [
+      [
+        "M",
+        5449,
+        0
+      ],
+      [
+        "L",
+        5450,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Midweight",
+      "100% Cotton fleece",
+      "300 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 1,
+    "sku": "LRVT-DST-LAVN",
+    "tone": "#a5a0d7"
+  },
+  {
+    "id": 5438,
+    "slug": "regular-fit-hoodie-charcoal-blue",
+    "name": "Regular Fit Hoodie",
+    "color": "Charcoal Blue",
+    "cat": "hoodies",
+    "price": 1490,
+    "sizes": [
+      [
+        "M",
+        5439,
+        1
+      ],
+      [
+        "L",
+        5440,
+        1
+      ],
+      [
+        "XL",
+        5441,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350+ GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 1,
+    "sku": "LRVT-RHD-CCBL",
+    "tone": "#52566e"
+  },
+  {
+    "id": 5426,
+    "slug": "drop-shoulder-hoodie-carmine-special-edition",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Carmine",
+    "cat": "hoodies",
+    "price": 2290,
+    "sizes": [
+      [
+        "M",
+        5427,
+        1
+      ],
+      [
+        "L",
+        5428,
+        1
+      ],
+      [
+        "XL",
+        5429,
+        1
+      ],
+      [
+        "XXL",
+        5430,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Heavyweight",
+      "100% Cotton fleece",
+      "350+ GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 1,
+    "special": 1,
+    "sku": "LRVT-DHD-CRMN",
+    "tone": "#98294b"
+  },
+  {
+    "id": 5389,
+    "slug": "drop-shoulder-hoodie-latte-brown",
+    "name": "Drop Shoulder Hoodie",
+    "color": "Latte Brown",
+    "cat": "hoodies",
+    "price": 1690,
+    "sizes": [
+      [
+        "M",
+        5390,
+        1
+      ],
+      [
+        "L",
+        5391,
+        1
+      ],
+      [
+        "XL",
+        5392,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Mid-heavyweight",
+      "100% Cotton fleece",
+      "350+ GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 5.0,
+    "reviews": 1,
+    "sku": "LRVT-DHD-LTBRN",
+    "tone": "#7a5f4e"
+  },
+  {
+    "id": 5331,
+    "slug": "regular-fit-hoodie-ice-blue",
+    "name": "Regular Fit Hoodie",
+    "color": "Ice Blue",
+    "cat": "hoodies",
+    "price": 1490,
+    "sizes": [
+      [
+        "M",
+        5332,
+        1
+      ],
+      [
+        "L",
+        5333,
+        1
+      ],
+      [
+        "XL",
+        5334,
+        1
+      ]
+    ],
+    "photos": 2,
+    "details": [
+      "Heavyweight",
+      "100% Cotton fleece",
+      "400 GSM",
+      "Brushed inside",
+      "2×2 rib cuffs and hem",
+      "Silicon and enzyme wash"
+    ],
+    "chart": null,
+    "rating": 0.0,
+    "reviews": 0,
+    "sku": "LRVT-RHD-ICBL",
+    "tone": "#82858e"
+  }
+]

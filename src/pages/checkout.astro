@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Bones from '../components/Bones.astro';
+import { DISTRICTS, CHECKOUT_MODE, ADVANCE, money, ICON } from '../scripts/store.js';
+const F = ({ id, label, ...rest }) => ({ id, label, rest });
+const contact = [
+  F({ id: 'first', label: 'First name', autocomplete: 'given-name' }), F({ id: 'last', label: 'Last name', autocomplete: 'family-name' }),
+  F({ id: 'phone', label: 'Mobile number', type: 'tel', inputmode: 'tel', autocomplete: 'tel', placeholder: '01XXXXXXXXX' }),
+  F({ id: 'email', label: 'Email', type: 'email', autocomplete: 'email' })
+];
+---
+<Base title="Checkout" plain>
+  <div class="wrap narrow">
+    <div class="trail"><a class="back" href="/bag/"><Fragment set:html={ICON.arrow} />Bag</a>{CHECKOUT_MODE !== 'live' && <p class="testmode">Test mode, nothing is charged</p>}</div>
+    <h1 class="page-title">Checkout</h1>
+    <div id="empty" hidden class="blank"><p>Your bag is empty, so there is nothing to check out.</p><a class="btn" href="/shop/">Go to the shop</a></div>
+    <form class="split" id="checkout" novalidate>
+      <div>
+        <fieldset><legend>Who is it for?</legend><div class="group">
+          {contact.map(f => <div class="cell"><input id={f.id} name={f.id} required aria-describedby={`${f.id}-e`} {...f.rest}><label for={f.id}>{f.label}</label><p class="err" id={`${f.id}-e`}></p></div>)}
+        </div><p class="hint">We only use these to confirm and deliver this order.</p></fieldset>
+
+        <fieldset><legend>Where should it go?</legend><div class="group">
+          <div class="cell pick"><select id="district" name="district" required autocomplete="address-level1" aria-describedby="district-e"><option value="">Choose</option>{[...DISTRICTS].sort((a, b) => a[1].localeCompare(b[1])).map(([v, n]) => <option value={v}>{n}</option>)}</select><label for="district">District</label><p class="err" id="district-e"></p></div>
+          <div class="cell"><input id="city" name="city" required autocomplete="address-level2" aria-describedby="city-e"><label for="city">Town or city</label><p class="err" id="city-e"></p></div>
+          <div class="cell wide"><input id="address" name="address" required autocomplete="street-address" placeholder="House, road, area" aria-describedby="address-e"><label for="address">Street address</label><p class="err" id="address-e"></p></div>
+          <div class="cell wide"><textarea id="note" name="note" rows="1" placeholder="A landmark, or a good time to call"></textarea><label for="note">Note for the courier (optional)</label></div>
+        </div><p class="hint" id="shipNote" aria-live="polite">Choose a district to see the delivery price.</p></fieldset>
+
+        <fieldset><legend>How would you like to pay?</legend><div class="group pays">
+          <label class="option"><input type="radio" name="pay" value="advance" checked><span><b>{money(ADVANCE)} now, the rest in cash on delivery</b><small>The advance confirms your order and comes off the total. It is not refunded once the parcel ships.</small></span></label>
+          <label class="option"><input type="radio" name="pay" value="full"><span><b>Everything now</b><small>Nothing to pay when it arrives.</small></span><strong id="fullSum"></strong></label>
+        </div><p class="hint">Pay by Bangla QR with bKash, Nagad, Rocket, Cellfin or your bank app.</p></fieldset>
+
+        <div class="finish">
+          <label class="agree"><input type="checkbox" id="terms" name="terms" required aria-describedby="terms-e"><span>I agree to the <a href="/terms/" target="_blank">terms</a></span></label>
+          <p class="err" id="terms-e"></p>
+          <p class="err block" id="formErr" role="alert"></p>
+          <button class="cta" id="place" type="submit" disabled>Place order</button>
+        </div>
+      </div>
+      <aside class="summary" id="summary" aria-label="Your order"><Bones kind="summary" /></aside>
+    </form>
+    <script is:inline>/* an empty bag never shows the form, not even for a moment */
+      try { if (!JSON.parse(localStorage.getItem('lorvett.bag') || '[]').length) { document.getElementById('checkout').hidden = true; document.getElementById('empty').hidden = false; } } catch {}</script>
+  </div>
+</Base>
+<script>import '../scripts/checkout.js';</script>

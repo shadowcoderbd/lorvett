@@ -1,0 +1,15 @@
+---
+import Info from '../layouts/Info.astro';
+import { DELIVERY, ADVANCE, NOTICE, money } from '../scripts/store.js';
+---
+<Info title="Shipping" intro="We deliver across Bangladesh with Steadfast Courier. International delivery is not available yet.">
+  <table><thead><tr><th>Where</th><th>Cost</th><th>Time</th></tr></thead><tbody>
+    <tr><th>Rajshahi district</th><td>{money(DELIVERY.local.price)}</td><td>{DELIVERY.local.days}</td></tr>
+    <tr><th>Everywhere else</th><td>{money(DELIVERY.rest.price)}</td><td>{DELIVERY.rest.days}</td></tr>
+  </tbody></table>
+  <p data-until={NOTICE.until}>{NOTICE.text}</p>
+  <h2>Confirming your order</h2>
+  <p>We ask for {money(ADVANCE)} in advance by Bangla QR. It comes off your total, and you pay the rest when the parcel arrives. Orders without the advance are cancelled after 24 hours.</p>
+  <h2>When it arrives</h2>
+  <p>Check the parcel while the rider is with you, before you pay. If something is damaged or wrong, <a href="/contact/">message us</a> right then.</p>
+</Info>

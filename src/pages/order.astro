@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import Bones from '../components/Bones.astro';
+---
+<Base title="Your order"><Fragment slot="head"><meta name="robots" content="noindex"></Fragment>
+  <div class="wrap narrow" id="order"><noscript>Turn on JavaScript to see your order.</noscript><Bones kind="order" /></div>
+</Base>
+<script>import '../scripts/order.js';</script>

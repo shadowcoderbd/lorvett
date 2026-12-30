@@ -1,0 +1,20 @@
+---
+/* Grey outlines shown until the real content is ready. kind: lines | summary | order | items */
+const { kind, n = 2 } = Astro.props;
+const list = Array.from({ length: n });
+---
+{kind === 'items' && list.map((_, i) => <li class="item" aria-hidden="true" style={`--n:${i}`}><span class="bone pic"></span><div><span class="bone" style="width:38%"></span><span class="bone tall" style="width:78%"></span><span class="bone" style="width:30%"></span></div></li>)}
+{kind === 'lines' && <div class="split bones" aria-hidden="true">
+  <ul class="lines">{list.map(() => <li><span class="bone pic"></span><div><span class="bone tall" style="width:120px"></span><span class="bone" style="width:160px;max-width:100%"></span><span class="bone" style="width:70px"></span><span class="bone box"></span></div><span class="bone tall" style="width:56px"></span></li>)}</ul>
+  <div class="summary"><span class="bone tall" style="width:70px"></span><span class="bone" style="width:100%"></span><span class="bone" style="width:80%"></span><span class="bone button"></span></div>
+</div>}
+{kind === 'summary' && <div class="bones" aria-hidden="true">
+  <span class="bone tall" style="width:110px"></span>
+  <ul>{list.map(() => <li><span class="bone pic"></span><div><span class="bone" style="width:80%"></span><span class="bone" style="width:55%"></span></div><span class="bone" style="width:44px"></span></li>)}</ul>
+  <span class="bone" style="width:100%"></span><span class="bone" style="width:100%"></span><span class="bone tall" style="width:60%"></span>
+</div>}
+{kind === 'order' && <div class="bones" aria-hidden="true">
+  <span class="bone title"></span><span class="bone" style="width:min(520px,100%)"></span><span class="bone" style="width:min(380px,80%)"></span>
+  <div class="split"><div>{[1, 2, 3, 4].map(() => <div class="row"><span class="bone" style="width:80px"></span><span class="bone" style="width:55%"></span></div>)}</div>
+  <div class="summary"><span class="bone tall" style="width:140px"></span><span class="bone" style="width:100%"></span><span class="bone" style="width:100%"></span><span class="bone" style="width:70%"></span></div></div>
+</div>}

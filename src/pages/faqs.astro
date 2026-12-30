@@ -1,0 +1,8 @@
+---
+import Info from '../layouts/Info.astro';
+const groups = [["Orders and payment", [["How do I place an order?", "Pick a size, add it to your bag and check out. You pay ৳200 in advance to confirm, and it comes off your total."], ["How can I pay?", "By Bangla QR from bKash, Nagad, Rocket, Cellfin or a bank app. You can pay in full, or pay the advance and give the rest in cash on delivery."], ["Can I change or cancel my order?", "Yes, until the parcel is with the courier. Message us on WhatsApp as soon as you can."]]], ["Delivery", [["Where do you deliver?", "Everywhere in Bangladesh. Rajshahi takes 1 to 2 business days and costs ৳80. Other districts take 2 to 4 business days and cost ৳140."], ["Can I check the parcel first?", "Yes. Open it while the rider is there, before you pay the balance."]]], ["Fit and quality", [["Which size should I take?", "Regular fit pieces are true to size. Drop shoulder pieces are roomier: take your usual size for the relaxed look, or one down for a closer fit. The size guide has exact measurements."], ["How heavy are the fabrics?", "T-shirts run from 180 to 230 GSM. Hoodies and sweatshirts run from 300 to 400 GSM. The exact weight is on each product page."]]], ["Exchanges", [["What if it does not fit?", "Ask for a size exchange within 5 days of delivery. The piece needs to be unworn and unwashed, with its tags."]]]];
+---
+<Info title="FAQs">
+  {groups.map(([name, list]) => <section><h2>{name}</h2><div class="acc">{list.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div></section>)}
+  <p>Something else? <a href="/contact/">Contact us</a>.</p>
+</Info>

@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { PRODUCTS, inStock } from '../../scripts/store.js';
+import { CATEGORIES } from '../../data/copy.js';
+export function getStaticPaths() {
+  return [undefined, 'hoodies', 'sweatshirts', 'tshirts', 'pants'].map(cat => ({ params: { cat } }));
+}
+const { cat } = Astro.params;
+const list = PRODUCTS.filter(p => !cat || p.cat === cat).sort((a, b) => inStock(b) - inStock(a));
+const title = cat ? CATEGORIES[cat] : 'Shop all';
+---
+<Base title={title}>
+  <div class="wrap">
+    <h1 class="page-title">{title}</h1>
+    <div class="tools">
+      <nav class="cats" aria-label="Categories">
+        <a href="/shop/" aria-current={cat ? undefined : 'page'}>All</a>
+        {Object.entries(CATEGORIES).map(([k, v]) => <a href={`/shop/${k}/`} aria-current={k === cat ? 'page' : undefined}>{v}</a>)}
+      </nav>
+      <div class="filters">
+        <label>Size <select id="size"><option value="">Any</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
+        <label>Sort <select id="sort"><option value="">Newest</option><option value="up">Price, low to high</option><option value="down">Price, high to low</option></select></label>
+      </div>
+    </div>
+    <p class="count" id="shopCount" aria-live="polite">{list.length} products</p>
+    <ul class="grid" id="grid">{list.map((p, i) => <Card p={p} eager={i < 4} />)}</ul>
+    <p class="none" id="none" hidden>Nothing in stock in that size here. <button class="link" id="clear">Show every size</button></p>
+  </div>
+</Base>
+<script>
+  const el = (id: string) => document.getElementById(id) as any;
+  const cards = [...document.querySelectorAll<HTMLElement>('#grid .card')];
+  function apply() {
+    const size = el('size').value, dir = el('sort').value;
+    const order = [...cards];
+    if (dir) order.sort((a, b) => (dir === 'up' ? 1 : -1) * (+a.dataset.price! - +b.dataset.price!));
+    let n = 0;
+    for (const c of order) {
+      const show = !size || c.dataset.sizes!.split(',').includes(size);
+      c.hidden = !show; if (show) n++;
+      el('grid').append(c);
+    }
+    el('shopCount').textContent = `${n} ${n === 1 ? 'product' : 'products'}${size ? ` in ${size}` : ''}`;
+    el('none').hidden = n > 0;
+  }
+  el('size').onchange = el('sort').onchange = apply;
+  el('clear').onclick = () => { el('size').value = ''; apply(); };
+  // the browser may restore earlier choices when coming back
+  addEventListener('pageshow', () => { if (el('size').value || el('sort').value) apply(); });
+</script>

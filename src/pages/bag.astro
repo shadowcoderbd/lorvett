@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import Bones from '../components/Bones.astro';
+---
+<Base title="Your bag">
+  <div class="wrap"><h1 class="page-title">Your bag</h1><div id="bag"><noscript>Turn on JavaScript to use the bag.</noscript><Bones kind="lines" /></div>
+  <script is:inline>/* outline as many lines as the bag has */
+    try { const n = JSON.parse(localStorage.getItem('lorvett.bag') || '[]').length, ul = document.querySelector('#bag .lines'); if (!n) ul.parentNode.remove(); else { while (ul.children.length > n) ul.lastElementChild.remove(); while (ul.children.length < Math.min(n, 6)) ul.append(ul.firstElementChild.cloneNode(true)); } } catch {}</script></div>
+</Base>
+<script>import '../scripts/bag.js';</script>

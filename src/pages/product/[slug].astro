@@ -1,0 +1,106 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { PRODUCTS, P, photo, money, fullName, inStock, ICON, NOTICE, ADVANCE, DELIVERY } from '../../scripts/store.js';
+import { CATEGORIES, fit, care, specs, heroOf, looksWith } from '../../data/copy.js';
+export const getStaticPaths = () => PRODUCTS.map(p => ({ params: { slug: p.slug }, props: { p } }));
+const { p } = Astro.props;
+const hero = heroOf(p), ok = inStock(p);
+const slides = [...(hero ? [{ hero }] : []), ...Array.from({ length: p.photos }, (_, i) => ({ n: i + 1 }))];
+const colours = PRODUCTS.filter(q => q.name === p.name);
+const worn = [...new Set(looksWith(p).flatMap(l => l.pieces.map(([id]) => id)))].filter(id => id !== p.id).map(id => P[id]);
+const pool = PRODUCTS.filter(q => q.id !== p.id && inStock(q) && !worn.includes(q));
+const more = [...worn.filter(inStock), ...pool.filter(q => q.cat === p.cat), ...pool.filter(q => q.cat !== p.cat)].slice(0, 4);
+const facts = p.details.join(', ');
+---
+<Base title={fullName(p)} description={`${fullName(p)}. ${facts}. ${money(p.price)}.`}>
+  <div class="wrap product">
+    <div class="trail">
+      <a class="back" id="back" href={`/shop/${p.cat}/`}><Fragment set:html={ICON.arrow} />Back</a>
+      <p class="crumbs"><a href="/shop/">Shop</a> / <a href={`/shop/${p.cat}/`}>{CATEGORIES[p.cat]}</a></p>
+    </div>
+    <article class="pdp">
+      <section class:list={['gallery', { single: slides.length < 2 }]} aria-label="Photos">
+        <div class="track" id="track" tabindex="0" aria-label="Photos, scroll sideways">
+          {slides.map((s, i) => s.hero
+            ? <figure class="cut"><img src={`/images/${s.hero.img}.webp`} width={s.hero.w} height="1500" alt={`Model wearing the ${fullName(p)}`} data-hero></figure>
+            : <figure><img src={photo(p, s.n)} width="1200" height="1200" alt={`${fullName(p)}, photo ${s.n}`} loading={i ? 'lazy' : 'eager'} data-hero={i === 0 ? '' : undefined}></figure>)}
+        </div>
+        {slides.length > 1 && <div class="thumbs" id="thumbs">
+          {slides.map((s, i) => <button aria-label={`Photo ${i + 1} of ${slides.length}`} aria-current={i === 0 ? 'true' : undefined}><img class:list={{ model: s.hero }} src={s.hero ? `/images/${s.hero.img}-soft.webp` : s.n < 3 ? photo(p, s.n, true) : photo(p, s.n)} width="72" height="72" alt=""></button>)}
+        </div>}
+      </section>
+
+      <section class="buy">
+        <h1>{p.name}</h1>
+        <p class="buy-price">{money(p.price)}{p.special && <small>Special edition</small>}{p.reviews > 0 && <a class="rated" href="#reviews"><span class="stars" style={`--n:${p.rating}`} aria-hidden="true"></span>{p.rating.toFixed(1)} from {p.reviews} {p.reviews === 1 ? 'review' : 'reviews'}</a>}</p>
+        <p class="buy-fit">{fit(p)}</p>
+
+        <div class="colours">
+          <p class="label">Colour <span id="colourName">{p.color}</span></p>
+          {colours.length > 1 && <ul>{colours.map(q => <li><a href={`/product/${q.slug}/`} aria-current={q === p ? 'page' : undefined} aria-label={inStock(q) ? q.color : `${q.color}, sold out`} data-name={inStock(q) ? q.color : `${q.color}, sold out`} class:list={{ sold: !inStock(q) }} style={`--tone:${q.tone}`}></a></li>)}</ul>}
+        </div>
+
+        <form id="buy" data-product={p.id}>
+          <fieldset class="sizes">
+            <legend class="label">Size</legend>
+            <a class="guide" href="#measure">Measurements</a>
+            <div class="chips">{p.sizes.map(([s, v, stock]) => <label class="chip"><input type="radio" name="size" value={v} data-size={s} disabled={!stock}><span>{s}</span></label>)}</div>
+            <p class="err" id="sizeErr" role="alert"></p>
+          </fieldset>
+          {ok
+            ? <div class="buyrow"><button class="cta" type="submit"><span>Add to bag</span><span class="cta-sum">{money(p.price)}</span></button></div>
+            : <p class="soldout">Sold out in every size. <a href={`/shop/${p.cat}/`}>See other {CATEGORIES[p.cat].toLowerCase()}</a></p>}
+        </form>
+        <p class="fine" data-until={NOTICE.until}>{NOTICE.text}</p>
+      </section>
+    </article>
+
+    <div class="details">
+      <section class="ship">
+        <h2>Delivery and exchanges</h2>
+        <ul>
+          <li><b>{money(DELIVERY.local.price)}</b><span>Rajshahi</span><small>{DELIVERY.local.days}</small></li>
+          <li><b>{money(DELIVERY.rest.price)}</b><span>Rest of Bangladesh</span><small>{DELIVERY.rest.days}</small></li>
+          <li><b>5 days</b><span>To exchange a size</span><small>Unworn, with tags</small></li>
+        </ul>
+        <p>Pay {money(ADVANCE)} by Bangla QR to confirm, and the rest in cash on delivery. <a href="/shipping/">More on delivery</a></p>
+      </section>
+      <div class="acc">
+        <details name="facts"><summary>Fabric <small>{specs(p).slice(0, 2).map(r => r[1].split(', ')[0]).join(', ')}</small></summary>
+          <dl>{specs(p).map(([a, b]) => <><dt>{a}</dt><dd>{b}</dd></>)}</dl>
+          {p.mockup && <p>The photo is a mock&#8209;up, so the real piece may look slightly different.</p>}
+        </details>
+        <details name="facts" id="measure"><summary>Measurements <small>{p.chart ? p.chart.map(r => r[0]).join(', ') : 'On request'}</small></summary>
+          {p.chart ? <>
+            <table><thead><tr><th>Inches</th><th>Length</th><th>Chest</th><th>Sleeve</th><th>Shoulder</th></tr></thead>
+            <tbody>{p.chart.map(r => <tr data-row={r[0]}>{r.map((c, i) => i ? <td>{c}</td> : <th>{c}</th>)}</tr>)}</tbody></table>
+            <p>Laid flat, with chest taken armpit to armpit. Allow half an inch either way.</p></>
+            : <p>There are no measurements for this piece yet. <a href="/contact/">Ask us</a> and we will measure your size.</p>}
+        </details>
+        <details name="facts"><summary>Care <small>Cold wash, inside out</small></summary>
+          <dl>{care(p).map(([a, b]) => <><dt>{a}</dt><dd>{b}</dd></>)}</dl>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap reviews" id="reviews" data-product={p.id} data-count={p.reviews}>
+    <div class="score">
+      <h2>{p.reviews ? 'Reviews' : 'What people say about Lorvett'}</h2>
+      {!p.reviews && <p>No one has reviewed this piece yet.</p>}
+      <div id="reviewScore"><span class="bone title" aria-hidden="true"></span></div>
+    </div>
+    <div>
+      <ul id="reviewList" aria-live="polite">{Array.from({ length: Math.min(p.reviews || 3, 3) }).map(() => <li aria-hidden="true"><span class="bone" style="width:130px"></span><span class="bone" style="width:90%"></span><span class="bone" style="width:60%"></span></li>)}</ul>
+      <button class="btn ghost" id="reviewMore" hidden></button>
+    </div>
+  </section>
+  <dialog class="photo" id="photo" aria-label="Customer photo"><button class="icon" data-close aria-label="Close" set:html={ICON.cross} /><img alt=""><button class="icon turn" id="photoPrev" aria-label="Previous photo" set:html={ICON.arrow} /><button class="icon turn" id="photoNext" aria-label="Next photo" set:html={ICON.arrow} /></dialog>
+
+  <section class="wrap more">
+    <h2>{worn.length ? 'Wear it with' : 'You may also like'}</h2>
+    <ul class="grid row">{more.map(q => <Card p={q} />)}</ul>
+  </section>
+</Base>
+<script>import '../../scripts/product.js'; import '../../scripts/reviews.js';</script>

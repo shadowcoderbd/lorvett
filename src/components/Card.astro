@@ -1,0 +1,18 @@
+---
+import { photo, money, fullName, inStock, ICON } from '../scripts/store.js';
+const { p, eager = false } = Astro.props;
+const ok = inStock(p);
+const sizes = p.sizes.filter(s => s[2]).map(s => s[0]);
+---
+<li class:list={['card', { sold: !ok }]} data-price={p.price} data-sizes={sizes.join()}>
+  <a class="card-photo" href={`/product/${p.slug}/`} tabindex="-1" aria-hidden="true">
+    <img src={photo(p, 1, true)} width="480" height="480" alt="" loading={eager ? 'eager' : 'lazy'}>
+    {p.photos > 1 && <img class="alt" src={photo(p, 2, true)} width="480" height="480" alt="" loading="lazy">}
+  </a>
+  <div class="card-text">
+    <h3><a href={`/product/${p.slug}/`}>{p.color}</a></h3>
+    <p>{p.name}</p>
+    <p class="price">{money(p.price)}{!ok && <span> Sold out</span>}{ok && p.special && <span> Special edition</span>}</p>
+  </div>
+  {ok && <button class="add" data-add={p.id} aria-label={`Add ${fullName(p)}`} set:html={ICON.plus} />}
+</li>
